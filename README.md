@@ -1,23 +1,39 @@
 # Python-CLI-Playground
 
-### Scenario
-Little Lemon is a charming neighborhood bistro that serves simple food and classic cocktails in a lively but casual environment. The restaurant features a locally sourced menu with daily specials.
-The restaurant is in the process of transition from a one-page website to a database driven web application using the Django framework.
-For the menu page, the owners would like to store the menu information in a database that can be updated as the menu changes seasonally.
-Managers need to be able to add or update menu by changing details for the name, description, price, or photo.
-This information will be displayed on a dedicated menu item page that will load when the users click on a menu item from the Menu page.
+My Python practice repository: exercises and small projects from the courses I've taken. It shows how I learned, not finished products.
 
-## Home Page
-![Home Page](https://github.com/ViniciusBatestin/Pytholn-CLI-Playground/blob/main/Meta%20Django/littlelemon/restaurant/static/img/gitphoto.png)
+## What's inside
 
-## About Page
-![About Page](https://github.com/ViniciusBatestin/Pytholn-CLI-Playground/blob/main/Meta%20Django/littlelemon/restaurant/static/img/gitphoto5.png)
+| Folder | What it is |
+| --- | --- |
+| `Meta Python` | Python fundamentals: classes, comprehensions, map/filter, JSON, a small ordering system, and unit tests with pytest |
+| `rice` | Beginner Python exercises from an online course (pig latin, leap years, number guessing, rock-paper-scissors-lizard-Spock) |
+| `Meta Django` | Django course projects, including the Little Lemon restaurant site below |
+| `Meta REST APIs` | Django REST Framework projects from Meta's APIs course |
+| `Meta Full-Stack` | Labs from Meta's full-stack course |
 
-## Menu Page
-![Menu Page](https://github.com/ViniciusBatestin/Pytholn-CLI-Playground/blob/main/Meta%20Django/littlelemon/restaurant/static/img/gitphoto3.png)
+## Little Lemon (Meta Django course)
 
-## Menu Item Page
-![Menu Item Page](https://github.com/ViniciusBatestin/Pytholn-CLI-Playground/blob/main/Meta%20Django/littlelemon/restaurant/static/img/gitphoto4.png)
+A Django site for a fictional bistro, moving from a one-page website to a database-driven app. Managers can add and update menu items (name, description, price, photo), and each item has its own page.
 
-## Booking Page
-![Booking Page](https://github.com/ViniciusBatestin/Pytholn-CLI-Playground/blob/main/Meta%20Django/littlelemon/restaurant/static/img/gitphoto2.png)
+### Home Page
+![Home Page](Meta%20Django/littlelemon/restaurant/static/img/gitphoto.png)
+
+### About Page
+![About Page](Meta%20Django/littlelemon/restaurant/static/img/gitphoto5.png)
+
+### Menu Page
+![Menu Page](Meta%20Django/littlelemon/restaurant/static/img/gitphoto3.png)
+
+### Menu Item Page
+![Menu Item Page](Meta%20Django/littlelemon/restaurant/static/img/gitphoto4.png)
+
+### Booking Page
+![Booking Page](Meta%20Django/littlelemon/restaurant/static/img/gitphoto2.png)
+
+## Run the tests
+
+```bash
+cd "Meta Python/test"
+pytest
+```
